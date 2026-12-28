@@ -1,0 +1,221 @@
+{
+  "at": "2026-12-28T16:49:53.360149+08:00",
+  "node": "v22.23.1",
+  "steps": [
+    {
+      "test": "field",
+      "actual": [
+        27.626,
+        66.503
+      ],
+      "passCheck": true
+    },
+    {
+      "test": "hover clearance",
+      "actual": "t 0.928 s y 5.14 m\n局部净空 3.291 m",
+      "passCheck": true
+    },
+    {
+      "test": "single step",
+      "actual": "0.008 s",
+      "passCheck": true
+    },
+    {
+      "test": "contact",
+      "actual": [
+        "3.900 m",
+        "1.253 m",
+        "0.398 s"
+      ],
+      "passCheck": true
+    },
+    {
+      "test": "pause",
+      "actual": "0.358 s",
+      "passCheck": true
+    },
+    {
+      "test": "arrival",
+      "actual": [
+        "9.000 m",
+        "0.550 m",
+        "2.003 s"
+      ],
+      "passCheck": true
+    },
+    {
+      "test": "rewind",
+      "actual": "0.000 s",
+      "passCheck": true
+    },
+    {
+      "test": "seek",
+      "actual": "0.008 s",
+      "passCheck": true
+    },
+    {
+      "test": "remove block",
+      "actual": "中心可达 · 2 解",
+      "passCheck": true
+    },
+    {
+      "test": "wind adjustment",
+      "actual": [
+        27.618,
+        66.548
+      ],
+      "passCheck": true
+    },
+    {
+      "test": "8 m",
+      "actual": [
+        26.565,
+        63.435
+      ],
+      "passCheck": true
+    },
+    {
+      "test": "negative control 27.565",
+      "actual": [
+        26.565,
+        63.435
+      ],
+      "passCheck": true
+    },
+    {
+      "test": "10 m tangent",
+      "actual": [
+        45
+      ],
+      "passCheck": true
+    },
+    {
+      "test": "envelope contact",
+      "actual": "相切\n45.000°\n1.414 s",
+      "passCheck": true
+    },
+    {
+      "test": "one root in domain",
+      "actual": [
+        "域内单解\n7.721°\n0.388 s",
+        [
+          7.721
+        ]
+      ],
+      "passCheck": true
+    },
+    {
+      "test": "window edge",
+      "actual": "仅窗口可达",
+      "passCheck": true
+    },
+    {
+      "test": "11 m",
+      "actual": [
+        [],
+        "不可达"
+      ],
+      "passCheck": true
+    },
+    {
+      "test": "limits",
+      "actual": {
+        "d": 11,
+        "h": 2.5,
+        "v": 13,
+        "g": 9,
+        "k": 0.18,
+        "angles": [
+          5,
+          80
+        ],
+        "wind": [
+          [
+            3,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            12,
+            0
+          ]
+        ],
+        "blocks": [],
+        "half": 0.25,
+        "dt": 0.008333333333333333
+      },
+      "passCheck": true
+    },
+    {
+      "test": "interrupt and restore",
+      "actual": {
+        "d": 9,
+        "h": 0.55,
+        "v": 11,
+        "g": 9.8,
+        "k": 0.18,
+        "angles": [
+          5,
+          80
+        ],
+        "wind": [
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            -1.8
+          ],
+          [
+            12,
+            0.8
+          ]
+        ],
+        "blocks": [
+          [
+            3.9,
+            4.55,
+            -1,
+            1.85
+          ]
+        ],
+        "half": 0.25,
+        "dt": 0.008333333333333333
+      },
+      "passCheck": true
+    },
+    {
+      "test": "mobile width",
+      "actual": 390,
+      "passCheck": true
+    },
+    {
+      "test": "tap retained",
+      "actual": "t 0.928 s y 5.14 m\n局部净空 3.291 m",
+      "passCheck": true
+    },
+    {
+      "test": "external/console/page errors",
+      "actual": [
+        [],
+        []
+      ],
+      "passCheck": true
+    }
+  ],
+  "errors": [],
+  "nonlocalRequests": [],
+  "loaded": [
+    "",
+    "reference/range.css",
+    "reference/physics.js",
+    "reference/plot.js",
+    "reference/controller.js",
+    "inputs/range.json"
+  ],
+  "chromium": "161.0.8219.4"
+}
